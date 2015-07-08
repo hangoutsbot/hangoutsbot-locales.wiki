@@ -19,7 +19,7 @@ chmod +x merge-compile.sh
 
 1. Execute `./update-messages.sh` to update `messages.pot` - this file is the base template for
    all other files, and is generated based on file list inside `POTFILES.in`
-2. Create the `<language>/LC_MESSAGES/` folder, replacing `<language>` with your desired code
+2. Create the `<language>/LC_MESSAGES/` folder, replacing `<language>` with your desired language code
 3. Copy `messages.pot` into it and rename it `hangupsbot.po`
 
 ## updating existing translations
@@ -28,7 +28,7 @@ chmod +x merge-compile.sh
    all other files, and is generated based on file list inside `POTFILES.in`
 2. Use the following command to tell merge-compile.sh where to find the existing `hangupsbot.po`
    to merge and compile: `export HANGOUTSBOT_LOCALE=<language>`, replacing `<language>` with 
-   the appropriate code
+   the appropriate language code
 3. Execute `./merge-compile.sh` which should run `msgmerge` on the `.po` file and merge latest
    changes (if any) in `messages.pot`; and subsequently compile the `.mo` file with `msgfmt`
 
