@@ -26,11 +26,11 @@ chmod +x merge-compile.sh
 
 1. Execute `./update-messages.sh` to update `messages.pot` - this file is the base template for
    all other files, and is generated based on file list inside `POTFILES.in`
-2. Use the following command to tell merge-compile.sh where to find the existing `hangupsbot.po`
+2. Use the following command to tell `merge-compile.sh` where to find the existing `hangupsbot.po`
    to merge and compile: `export HANGOUTSBOT_LOCALE=<language>`, replacing `<language>` with 
    the appropriate language code
 3. Execute `./merge-compile.sh` which should run `msgmerge` on the `.po` file and merge latest
-   changes (if any) in `messages.pot`; and subsequently compile the `.mo` file with `msgfmt`
+   changes (if any) from `messages.pot`; and subsequently compile the `.mo` file with `msgfmt`
 
 Note: `./merge-compile.sh` will check for the existence of the `.po` file and the 
   `HANGOUTSBOT_LOCALE` environment variable before executing.
