@@ -4,10 +4,12 @@ This is a preliminary guide, and subject to change.
 
 ## initialising your environment
 
-1. Check out the super-project (hangoutsbot) and initialise the locale submodule (this repo).
+1. You will need the `gettext` package on your system. For Debian users (and related distros):
+   `sudo apt-get install gettext`
+2. Check out the super-project (hangoutsbot) and initialise the locale submodule (this repo).
    Note: Don't forget to set up locale project tracking with `git checkout master` 
    (or whichever branch you are working on).
-2. In this repo, make both `update-messages.sh` and `merge-compile.sh` executable with:
+3. In this repo, make both `update-messages.sh` and `merge-compile.sh` executable with:
 ```
 chmod +x update-messages.sh
 chmod +x merge-compile.sh
